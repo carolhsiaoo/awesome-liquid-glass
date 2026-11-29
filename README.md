@@ -45,6 +45,7 @@ This list includes design resources, development tools, libraries, and projects 
 ### Flutter
 
 - [liquid_glass_renderer](https://github.com/whynotmake-it/flutter_liquid_glass/tree/main/packages/liquid_glass_renderer) - Flutter implementation of Liquid Glass.
+- [uikit_liquid_glass](https://github.com/yahyakhalid/flutter-uikit-liquid-glass) - Hosts Apple's native UIGlassEffect and UITabBar in Flutter as platform views, with a Dart fallback. RTL-ready, guide in English and Arabic.
 
 ## Recreations
 
