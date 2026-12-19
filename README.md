@@ -41,6 +41,7 @@ This list includes design resources, development tools, libraries, and projects 
 ### Web
 
 - [liquid-glass-react](https://github.com/rdev/liquid-glass-react) - React.js implementation of Liquid Glass.
+- [glacia](https://github.com/binyamfeyissa/glacia) - Liquid Glass component library for React (100 components) and React Native (47 components), with docs in 11 languages.
 
 ### Flutter
 
